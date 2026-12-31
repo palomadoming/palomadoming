@@ -1,4 +1,4 @@
-Hi, I'm Paloma! 👋
+### Hi, I'm Paloma! 👋
 
 I'm a third-year student pursuing a Double Degree in Computer Science Engineering and Robotics & Artificial Intelligence Engineering.
 
